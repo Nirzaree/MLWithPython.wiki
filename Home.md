@@ -1,6 +1,6 @@
 Welcome to the MLWithPython wiki!
 
-This repo contains or is aimed to contain Case studies for machine learning in Python. 
+This repo contains python notebooks for i) understanding various ML concepts & ii) analysing specific datasets. 
 
 Here's the index by dataset: 
 1. Breast Cancer Dataset
