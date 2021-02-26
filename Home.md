@@ -12,6 +12,6 @@ Here's the index by dataset:
 
 Concepts Notebooks:
 1. Regression : Linear, Lasso, Ridge, Polynomial
-2. Classification: 
+2. Classification: Logistic Regression, SVM, Decision Trees, Random Forest, Gradient Boosted Trees, Naive Bayes
 3. Neural Networks:
 4. Clustering
